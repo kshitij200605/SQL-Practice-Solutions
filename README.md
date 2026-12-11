@@ -179,30 +179,7 @@ FROM (
 
 ---
 
-## 7. Interview Questions
-
-```sql
--- Find the second highest salary
-SELECT DISTINCT salary
-FROM employees
-ORDER BY salary DESC
-LIMIT 1 OFFSET 1;
-
--- Alternative: Second highest salary using a subquery
-SELECT MAX(salary) AS second_highest_salary
-FROM employees
-WHERE salary < (SELECT MAX(salary) FROM employees);
-
--- Find duplicate employee names
-SELECT name, COUNT(*) AS occurrences
-FROM employees
-GROUP BY name
-HAVING COUNT(*) > 1;
-```
-
----
-
-## 8. Advanced Basics (`LIMIT`, `OFFSET`)
+## 7. Advanced Basics (`LIMIT`, `OFFSET`)
 
 ```sql
 -- Top 3 highest paid employees
